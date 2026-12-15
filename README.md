@@ -5,7 +5,6 @@ A working demo isn't a production system. In compliance work, the system has to 
 ## What I bring
 
 - PCI DSS assessments, including Reports on Compliance (ROCs)
-- Third-party service provider (TPSP) management
 - Assessment experience across AWS, GCP and Oracle Cloud Infrastructure
 - A public service background that started in the U.S. Navy, followed by roles with TSA, SSA and DFAS
 
@@ -20,9 +19,3 @@ I'm looking at how the forward deployed engineer approach applies to compliance.
 ## Ground rules I build by
 
 - A person makes the compliance judgment. Automation gathers and organizes.
-- Every finding traces back to evidence.
-- Client data stays out of public repositories.
-
-## Contact
-
-[LinkedIn or email]
