@@ -1,16 +1,13 @@
-## Hi there 👋
+## Hi, I'm Mark 👋
 
-<!--
-**mhatfie/mhatfie** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a PCI compliance analyst based in Tulsa, OK. I work on PCI DSS assessments and the quality assurance that goes with them.
 
-Here are some ideas to get you started:
+### What I work on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **PCI DSS assessment and QA.** Evidence review, cross-referencing, and reporting.
+- **Automation.** PowerShell and Python for repetitive compliance and reporting tasks.
+- **Markets.** [cot_reports](https://github.com/mhatfie/cot_reports) builds Commitment of Traders reports for currency pairs.
+
+### Find me
+
+- Website: [hatfieldmark.com](https://hatfieldmark.com)
