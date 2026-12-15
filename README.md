@@ -1,3 +1,5 @@
+![Mark Hatfield, PCI DSS assessor](banner.svg)
+
 ## Hi, I'm Mark 👋
 
 I'm a PCI compliance analyst based in Tulsa, OK. I work on PCI DSS assessments and the quality assurance that goes with them.
