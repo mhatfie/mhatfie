@@ -8,6 +8,3 @@ I'm a PCI compliance analyst based in Tulsa, OK. I work on PCI DSS assessments a
 - **Automation.** PowerShell and Python for repetitive compliance and reporting tasks.
 - **Markets.** [cot_reports](https://github.com/mhatfie/cot_reports) builds Commitment of Traders reports for currency pairs.
 
-### Find me
-
-- Website: [hatfieldmark.com](https://hatfieldmark.com)
