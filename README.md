@@ -1,6 +1,6 @@
 I'm a PCI DSS Qualified Security Assessor interested in AI-assisted compliance automation.
 
-A working demo isn't a production system. In compliance work, the system has to respect access controls, use current data, show its evidence and have a clear owner. I want to build tools that hold up under those conditions.
+A working demo isn't a production system. In compliance work, the system has to respect access controls, use current data, show its evidence and have a clear owner. I build tools that hold up under those conditions.
 
 ## What I bring
 
